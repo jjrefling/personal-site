@@ -1,0 +1,9 @@
+# How personal-site is released. The release command reads this file.
+# This project has no version. Commit a change, then run: release ship personal-site
+# Public: GitHub Pages serves index.html at jjrefling.com. Made public on JJ's yes.
+
+name = "personal-site"
+visibility = "public"
+remote = "jjrefling/personal-site"
+branch = "main"
+scan = "public"
